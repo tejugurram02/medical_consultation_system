@@ -1,0 +1,150 @@
+/* Dashboard.css */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f0f4f8; /* Cool light blue-gray */
+}
+
+.sidebar {
+  width: 250px;
+  background-color:   #383838; /* Medical blue */
+  color: #fff;
+  padding: 20px;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff; /* White color */
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 10px;
+}
+
+.sidebar-menu li a {
+  display: block;
+  padding: 10px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.sidebar-menu li a:hover {
+  background-color: #1976d2; /* Darker blue */
+}
+
+.sidebar-menu li.active a {
+  background-color: #64b5f6; /* Lighter blue */
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #fff;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-overview {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-overview h2 {
+  font-size: 24px;
+  color: #dadfe2; /* Medical blue */
+  margin-bottom: 20px;
+}
+
+.dashboard-stats {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 20px;
+  background-color: #e3f2fd; /* Very light blue */
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #546e7a; /* Blue-gray */
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e88e5; /* Medical blue */
+  margin: 10px 0;
+}
+
+.stat-link {
+  color: #1976d2; /* Darker blue */
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.stat-link:hover {
+  text-decoration: underline;
+}
+
+.recent-activity {
+  background-color: #e3f2fd; /* Very light blue */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recent-activity h3 {
+  font-size: 20px;
+  color: #1e88e5; /* Medical blue */
+  margin-bottom: 15px;
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.activity-list li {
+  background-color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activity-date {
+  font-weight: bold;
+  color: #546e7a; /* Blue-gray */
+}
+
+.activity-desc {
+  color: #333;
+}

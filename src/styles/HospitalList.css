@@ -1,0 +1,132 @@
+/* HospitalList.css */
+.module-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #f9f9f9; /* Keep this neutral */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.module-container h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.hospital-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.hospital-card {
+  background-color: #e6f3ff; /* Light blue background for square cards */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #cce6ff; /* Light blue border */
+}
+
+.hospital-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hospital-card h3 {
+  font-size: 22px;
+  color: #007bff;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.hospital-card p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hospital-card p strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.hospital-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.hospital-rating span {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.star-rating {
+  display: flex;
+  gap: 3px;
+}
+
+.star {
+  color: #e0e0e0;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.star.filled {
+  color: #ffcc00;
+}
+
+.hospital-card .btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.hospital-card .btn:hover {
+  background: linear-gradient(135deg, #0056b3, #003d80);
+  transform: scale(1.05);
+}
+
+.hospital-card .btn:active {
+  transform: scale(0.95);
+}
+
+/* Additional hover effect for the entire card */
+.hospital-card:hover .btn {
+  background: linear-gradient(135deg, #0056b3, #003d80);
+}
+
+/* Animation for the card hover */
+@keyframes cardHover {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+.hospital-card:hover {
+  animation: cardHover 0.3s ease forwards;
+}

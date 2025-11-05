@@ -1,0 +1,150 @@
+/* BillingPayments.css */
+.module-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff; /* Keep the background white */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.module-container h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.billing-summary {
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background-color: #e6f3ff; /* Light blue background for outstanding balance box */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #333; /* Dark text for better contrast */
+}
+
+.summary-card h3 {
+  font-size: 20px;
+  color: #007bff; /* Blue text for the heading */
+  margin-bottom: 10px;
+}
+
+.summary-card .balance {
+  font-size: 28px;
+  font-weight: bold;
+  color: #007bff; /* Blue text for the balance */
+  margin: 15px 0;
+}
+
+.summary-card .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.summary-card .btn-primary {
+  background-color: #007bff; /* Blue background for button */
+  color: #fff; /* White text for button */
+}
+
+.summary-card .btn-primary:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+.section-title {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.transactions-table {
+  overflow-x: auto;
+}
+
+.transactions-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff; /* Keep the background white */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.transactions-table th {
+  background-color: #f9f9f9; /* Keep the background light gray */
+  font-weight: bold;
+  color: #333;
+}
+
+.transactions-table td {
+  color: #555;
+}
+
+.transactions-table .status {
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.transactions-table .status.pending {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.transactions-table .status.paid {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.transactions-table .btn {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.transactions-table .btn-small {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.transactions-table .btn-primary {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.transactions-table .btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.transactions-table .btn-outline {
+  background-color: transparent;
+  border: 1px solid #007bff;
+  color: #007bff;
+}
+
+.transactions-table .btn-outline:hover {
+  background-color: #007bff;
+  color: #fff;
+}
